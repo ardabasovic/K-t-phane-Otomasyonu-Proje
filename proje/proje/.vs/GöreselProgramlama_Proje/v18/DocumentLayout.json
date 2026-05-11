@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\sqlba\u011Flant\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\sqlba\u011Flant\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|c:\\users\\asus\\desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\epostakontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\epostakontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\epostakontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\epostakontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\alinankitaplar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\alinankitaplar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\personelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\personelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\yazarekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\yazarekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\teslimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\teslimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\teslimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\teslimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\teslimet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\teslimet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\teslimet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\teslimet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\personelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\personelekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\alinankitaplar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\alinankitaplar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\yazarekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\yazarekle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|C:\\Users\\ASUS\\Desktop\\proje\\proje\\g\u00F6reselprogramlama_proje\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A4AAFC-1904-4699-A045-855FD49D3405}|G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje.csproj|solutionrelative:g\u00F6reselprogramlama_proje\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "YazarEkle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\YazarEkle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\YazarEkle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form7.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form7.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form7.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AlinanKitaplar.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAhwFUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:39.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AlinanKitaplar.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs",
+              "ToolTip": "C:\\Users\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\AlinanKitaplar.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:39.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sqlba\u011Flant\u0131.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\sqlba\u011Flant\u0131.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\sqlba\u011Flant\u0131.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\sqlba\u011Flant\u0131.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\sqlba\u011Flant\u0131.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:40.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "ToolTip": "C:\\Users\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:40.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EpostaKontrol.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwHEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:40.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EpostaKontrol.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs",
+              "ToolTip": "C:\\Users\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\bicer\\Desktop\\220716060 Emre Bi\u00E7er\\220716060\\G\u00F6reselProgramlama_Proje\\EpostaKontrol.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:40.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "YazarEkle.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\YazarEkle.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAApwHQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TeslimAl.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "ViewState": "AQIAAHMAAAAAAAAAAAASwIQAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TeslimAl.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\TeslimAl.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\TeslimAl.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\TeslimAl.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TeslimEt.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAhwI8AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TeslimEt.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\TeslimEt.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\TeslimEt.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\TeslimEt.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form10.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form10.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form10.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form5.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form5.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form5.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form9.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAIAwwGgAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form9.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form9.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form9.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form9.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form8.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAApwHEAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form8.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form8.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form8.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form8.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Form10.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form10.cs",
+              "ViewState": "AQIAAIwAAAAAAAAAAAApwJ8AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:39.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PersonelEkle.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "ViewState": "AQIAANAAAAAAAAAAAIAwwOMAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form6.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form6.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form6.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form6.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAIAwwHkAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PersonelEkle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\PersonelEkle.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\PersonelEkle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\PersonelEkle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form1.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAgwOsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:10:40.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form2.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAlwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form3.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form3.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form3.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form3.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAApwFIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form5.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAhwHAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Form11.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAApwFYAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form11.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form11.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form11.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form11.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form4.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form4.cs",
+              "ToolTip": "C:\\Users\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form4.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\..\\..\\Emre\\source\\repos\\G\u00F6reselProgramlama_Proje\\G\u00F6reselProgramlama_Proje\\Form4.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form7.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "RelativeDocumentMoniker": "G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\proje\\proje\\G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "RelativeToolTip": "G\u00F6reselProgramlama_Proje\\Form7.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAIAwwGoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-05-11T18:10:40.544Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

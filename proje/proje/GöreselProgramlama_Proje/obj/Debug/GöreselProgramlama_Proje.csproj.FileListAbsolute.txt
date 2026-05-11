@@ -1,0 +1,78 @@
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe.config
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.pdb
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.AssemblyReference.cache
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.AlinanKitaplar.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.EpostaKontrol.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form1.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form10.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form11.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form2.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form3.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form4.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form5.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form6.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form7.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form8.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form9.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.PersonelEkle.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Properties.Resources.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimAl.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimEt.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.YazarEkle.resources
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.GenerateResource.cache
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.CoreCompileInputs.cache
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.exe
+C:\Users\Emre\source\repos\GöreselProgramlama_Proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.pdb
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.AssemblyReference.cache
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.exe
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.pdb
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe.config
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.pdb
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.AlinanKitaplar.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.EpostaKontrol.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form1.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form10.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form11.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form2.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form3.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form4.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form5.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form6.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form7.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form8.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form9.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.PersonelEkle.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Properties.Resources.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimAl.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimEt.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.YazarEkle.resources
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.GenerateResource.cache
+C:\Users\bicer\Desktop\220716060 Emre Biçer\220716060\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe.config
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.exe
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\bin\Debug\GöreselProgramlama_Proje.pdb
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.AlinanKitaplar.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.EpostaKontrol.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form1.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form10.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form11.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form2.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form3.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form4.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form5.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form6.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form7.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form8.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Form9.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.PersonelEkle.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.Properties.Resources.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimAl.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.TeslimEt.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.YazarEkle.resources
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.exe
+C:\Users\ASUS\Desktop\proje\proje\GöreselProgramlama_Proje\obj\Debug\GöreselProgramlama_Proje.pdb
